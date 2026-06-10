@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyTorch model and tokenizer artifacts
+*.pt
+*.pkl
+
+# VS Code
+.vscode/
